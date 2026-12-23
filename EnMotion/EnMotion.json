@@ -1,0 +1,21 @@
+{
+  "Name": "EnMotion",
+  "Author": "Lewdelle",
+  "Punchline": "Shows which emotes your mods change, and plays them.",
+  "Description": "Lists emotes, dances, expressions and idle poses altered by Penumbra mods and plays them with one click. Keep favourites at hand, filter by mod, search all mods and their options, pick a mod variant per emote or pose, jump straight to an idle pose, and use the compact view to keep it open while you play. Requires Penumbra.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "emote",
+    "penumbra",
+    "mods",
+    "pose",
+    "dance"
+  ],
+  "CategoryTags": [
+    "other"
+  ],
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "IconUrl": "https://raw.githubusercontent.com/Lewdelle/EnMotion/main/EnMotion/images/icon.png",
+  "RepoUrl": "https://github.com/Lewdelle/EnMotion"
+}
