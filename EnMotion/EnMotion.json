@@ -17,5 +17,10 @@
   "LoadRequiredState": 0,
   "LoadSync": false,
   "IconUrl": "https://raw.githubusercontent.com/Lewdelle/EnMotion/main/EnMotion/images/icon.png",
+  "ImageUrls": [
+    "https://raw.githubusercontent.com/Lewdelle/EnMotion/main/EnMotion/images/preview-1.png",
+    "https://raw.githubusercontent.com/Lewdelle/EnMotion/main/EnMotion/images/preview-2.png",
+    "https://raw.githubusercontent.com/Lewdelle/EnMotion/main/EnMotion/images/preview-3.png"
+  ],
   "RepoUrl": "https://github.com/Lewdelle/EnMotion"
 }

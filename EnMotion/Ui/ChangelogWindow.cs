@@ -78,14 +78,7 @@ public sealed class ChangelogWindow : Window
                     Widgets.Pill(Loc.T("New", "Neu"), Theme.Accent, Theme.Accent);
                 }
 
-                foreach (var point in entry.Points)
-                {
-                    ImGui.TextColored(Theme.Muted, "•");
-                    ImGui.SameLine();
-                    ImGui.PushTextWrapPos(ImGui.GetCursorPosX() + width - 16);
-                    ImGui.TextUnformatted(point.ToString());
-                    ImGui.PopTextWrapPos();
-                }
+                ChangelogView.Draw(entry, width);
             }, fresh);
             ImGui.Spacing();
         }

@@ -4,6 +4,8 @@ Shows which emotes, dances and expressions your Penumbra mods actually change, p
 them with one click, and lets you pick idle poses directly instead of cycling through
 them. Built to stay open on screen while you play.
 
+![Main window with favourites and modded emotes](EnMotion/images/readme-1.png)
+
 ## Why
 
 Mods change emotes, but the game never tells you which ones. You end up remembering
@@ -54,6 +56,8 @@ to narrow the grid down.
 **Search.** Type an emote, a mod or a mod option. Besides the tiles of the current tab you
 see every match in your mods across all tabs, with the emote or pose it changes.
 
+![Search results from all mods](EnMotion/images/readme-2.png)
+
 **Poses** shows your current stance as a card with one chip per idle pose. Click a chip
 to jump straight to it — no more tapping `/cpose` four times and overshooting. It works
 out of a running emote too; the pose applies once the character settles. Right-click a
@@ -70,6 +74,8 @@ favourites row of every tab.
 - **Hide in combat** hides window and button during fights; they come back afterwards.
 - **Close after playing** for those who prefer to open it, pick, and get it out of the
   way.
+
+![Compact view and variant menu](EnMotion/images/readme-3.png)
 
 ## The button
 

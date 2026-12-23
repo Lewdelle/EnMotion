@@ -2,7 +2,13 @@ using Dalamud.Plugin.Services;
 
 namespace EnMotion;
 
-public sealed record ChangelogEntry(string Version, string Date, IReadOnlyList<LocText> Points);
+public sealed record ChangelogEntry(string Version, string Date)
+{
+    public IReadOnlyList<LocText> Infos { get; init; } = [];
+    public IReadOnlyList<LocText> Features { get; init; } = [];
+    public IReadOnlyList<LocText> Changes { get; init; } = [];
+    public IReadOnlyList<LocText> Fixes { get; init; } = [];
+}
 
 public sealed record WelcomeContent(
     string Name,
