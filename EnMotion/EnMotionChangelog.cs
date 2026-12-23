@@ -10,19 +10,6 @@ public static class EnMotionChangelog
             [
                 new("EnMotion is out of its early stage and reaches version 1.0.",
                     "EnMotion ist aus der Anfangsphase raus und erreicht Version 1.0."),
-            ],
-            Changes =
-            [
-                new("Patch notes are grouped into info, features, changes and fixes.",
-                    "Patchnotes sind in Infos, Features, Änderungen und Fixes unterteilt."),
-                new("New plugin icon.",
-                    "Neues Plugin-Icon."),
-            ],
-        },
-        new("0.2.8.0", "2026-12-23")
-        {
-            Infos =
-            [
                 new("My plugins move to a new repository. A window helps you switch in two clicks.",
                     "Meine Plugins ziehen in eine neue Repo um. Ein Fenster hilft dir, in zwei Klicks zu wechseln."),
             ],
@@ -41,6 +28,10 @@ public static class EnMotionChangelog
                     "Einstellungen, Abhängigkeiten und Info sind jetzt Icons."),
                 new("Header and tabs stay in place while scrolling the settings.",
                     "Kopf und Tabs bleiben beim Scrollen der Einstellungen stehen."),
+                new("Patch notes are grouped into info, features, changes and fixes.",
+                    "Patchnotes sind in Infos, Features, Änderungen und Fixes unterteilt."),
+                new("New plugin icon.",
+                    "Neues Plugin-Icon."),
             ],
             Fixes =
             [
