@@ -103,8 +103,8 @@ icon: window, tiles and button. The interface is available in English and German
 
 ## Contact
 
-- Bugs: [form](https://github.com/Lewdelle/EnMotion/issues/new?template=bug_report.yml) or peaches@sluttysophie.de
-- Ideas and feedback: [form](https://github.com/Lewdelle/EnMotion/issues/new?template=feature_request.yml) or lewdelle@sluttysophie.de
+- Bugs: [form](https://github.com/Lewdelle/EnMotion/issues/new?template=bug_report.yml) or peaches@lewdelle.de
+- Ideas and feedback: [form](https://github.com/Lewdelle/EnMotion/issues/new?template=feature_request.yml) or ideas@lewdelle.de
 
 Reports on GitHub are public. Write an email for anything private.
 
