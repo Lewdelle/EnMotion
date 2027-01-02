@@ -19,7 +19,8 @@ public sealed record AboutInfo(
     string License,
     string Copyright,
     IReadOnlyList<AboutLink> Links,
-    IReadOnlyList<AboutContact> Contacts);
+    IReadOnlyList<AboutContact> Contacts,
+    AboutLink Support);
 
 public static class AboutView
 {
@@ -59,6 +60,36 @@ public static class AboutView
             "Meldungen auf GitHub sind öffentlich und brauchen ein Konto. Für Privates schreib eine Mail."));
         foreach (var contact in info.Contacts)
             Widgets.Card(contact.Template, _ => ContactRow(info, contact));
+
+        ImGui.Dummy(new Vector2(0, 4));
+        Widgets.SectionHeader(Loc.T("Support Lewdelle", "Lewdelle unterstützen"));
+        Widgets.Card("support", width =>
+        {
+            var label = info.Support.Label.ToString();
+            var icon = info.Support.Icon;
+            var note = Loc.T(
+                "The plugin is free. A tip on Ko-fi is welcome.",
+                "Das Plugin ist kostenlos. Ein Trinkgeld auf Ko-fi ist willkommen.");
+            var buttonWidth = Widgets.PrimaryButtonWidth(label, icon);
+            var left = ImGui.GetCursorPosX();
+            var noteWidth = width - buttonWidth - ImGui.GetStyle().ItemSpacing.X;
+            var sideBySide = noteWidth > 0
+                && ImGui.CalcTextSize(note, false, noteWidth).Y <= ImGui.GetTextLineHeight() * 2;
+
+            if (sideBySide)
+                ImGui.AlignTextToFramePadding();
+            ImGui.PushTextWrapPos(left + (sideBySide ? noteWidth : width));
+            ImGui.TextColored(Theme.Muted, note);
+            ImGui.PopTextWrapPos();
+
+            if (sideBySide)
+                ImGui.SameLine();
+            ImGui.SetCursorPosX(left + Math.Max(0, width - buttonWidth));
+            if (Widgets.PrimaryButton(label, icon))
+                Dalamud.Utility.Util.OpenLink(info.Support.Url);
+            if (ImGui.IsItemHovered())
+                ImGui.SetTooltip(info.Support.Url);
+        });
 
         ImGui.Dummy(new Vector2(0, 4));
         Widgets.SectionHeader(Loc.T("License", "Lizenz"));

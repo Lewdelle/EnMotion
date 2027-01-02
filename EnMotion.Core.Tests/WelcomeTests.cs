@@ -7,6 +7,14 @@ public class WelcomeTests
     private const string Running = "0.2.3.0";
 
     [Fact]
+    public void LatestChangelogVersion_MatchesAssemblyVersion()
+    {
+        var assemblyVersion = typeof(EnMotionChangelog).Assembly.GetName().Version;
+        Assert.True(WelcomeRules.TryParse(EnMotionChangelog.Entries[0].Version, out var changelogVersion));
+        Assert.Equal(assemblyVersion, changelogVersion);
+    }
+
+    [Fact]
     public void Decide_NoConfig_IsFreshInstall()
     {
         Assert.Equal(WelcomeAction.ShowWelcome, WelcomeRules.Decide(false, null, Running));

@@ -25,5 +25,6 @@ public static class EnMotionAbout
             new(new("Ideas and feedback", "Ideen und Feedback"),
                 new("Something is missing or could work better.", "Etwas fehlt oder könnte besser sein."),
                 Repository, "feature_request.yml", "ideas@lewdelle.de"),
-        ]);
+        ],
+        new(new("Support on Ko-fi", "Auf Ko-fi unterstützen"), FontAwesomeIcon.Heart, "https://ko-fi.com/lewdelle"));
 }
